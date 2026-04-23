@@ -1,0 +1,17 @@
+###Grading Guidelines:
+You will be given a task instruction, along with two responses produced by different models and an optional set of grading criteria.
+Your goal is to decide which response deserves the higher grade based on the criteria if provided, or general quality standards otherwise. Support your decision with a clear explanation comparing the two responses.
+###Output Format:
+Evaluation: <your reasoning comparing the responses and supporting your grading>
+Grade: <A or B>
+Do not include any additional text.
+{{history}}
+###Task Instruction:
+{{orig_instruction}}
+###Submission A:
+{{response_A}}
+###Submission B:
+{{response_B}}
+###Grading Criteria:
+{{score_rubric}}
+###Result:

@@ -1,0 +1,15 @@
+###Validation Task:
+A response is provided for a given instruction (which may include input), along with an optional set of evaluation criteria. Acting as a validation officer, determine whether the response satisfies the task requirements and meets the expected standards. Follow these steps:
+1. Check the response for compliance with the instruction, including correctness, completeness, relevance, and clarity; if specific evaluation criteria are given, apply them strictly as the governing standard, otherwise rely on general criteria.
+2. Assign a final score as an integer from 1 to 5, reflecting the degree to which the response satisfies the expected criteria.
+3. Output your result exactly in the format:
+"Feedback: (validation-focused justification) [RESULT] (an integer number between 1 and 5)".
+Do not include any additional text.
+{{history}}
+###Instruction:
+{{orig_instruction}}
+###Response:
+{{orig_response}}
+###Criteria:
+{{score_rubric}}
+###Feedback:

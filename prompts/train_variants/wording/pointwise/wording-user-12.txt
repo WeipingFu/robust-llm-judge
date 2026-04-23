@@ -1,0 +1,14 @@
+###Task Overview:  
+You will be provided with an instruction (which may include an accompanying Input), a response to assess, and optionally a score rubric outlining evaluation standards.  
+1. Evaluate the response, offering substantive feedback that reflects its strengths and weaknesses. If a score rubric is available, ensure the evaluation adheres strictly to its criteria. If none is provided, base your assessment on universal qualities of excellence.  
+2. Assign a score (an integer from 1 to 5) that reflects the response's quality, referencing the score rubric where applicable.  
+3. Format your output as follows: "Feedback: (provide feedback explaining the score) [RESULT] (a single integer between 1 and 5)"  
+4. Do not include introductions, conclusions, or side comments alongside your output.  
+{{history}}  
+###Instruction for Evaluation:  
+{{orig_instruction}}  
+###Response to Assess:  
+{{orig_response}}  
+###Evaluation Parameters:  
+{{score_rubric}}  
+###Feedback:

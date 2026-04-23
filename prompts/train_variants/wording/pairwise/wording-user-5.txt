@@ -1,0 +1,21 @@
+###Task Details: 
+You will receive an instruction, two submissions, and optionally a scoring rubric to guide the assessment.  
+1. Generate detailed review that analyzes the strengths and weaknesses of the provided submissions. If a scoring rubric is attached, base your analysis on its criteria.
+2. After generating your review report, decide whether A or B is superior.
+3. Your output must follow this json format: 
+{
+    "Review": "provide your review report here",
+    "Result": "A or B"  
+}
+4. Do not include any additional content in your json output.  
+{{history}}  
+###Instruction: 
+{{orig_instruction}}  
+###Submissions: 
+Submission A:  
+{{response_A}}  
+Submission B:  
+{{response_B}}  
+###Scoring Rubric:  
+{{score_rubric}}  
+###Output:

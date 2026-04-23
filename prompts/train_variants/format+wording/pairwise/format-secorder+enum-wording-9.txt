@@ -1,0 +1,16 @@
+###Response A:
+{{response_A}}
+###Overview:
+- Inputs: an instruction, alongside two responses for assessment. Sometimes, you will also have evaluation criteria to guide the process.
+- Steps:
+a. Critique the responses by crafting detailed evaluation feedback on their quality. If evaluation criteria are provided, structure your critique strictly according to the criteria.
+b. Following your evaluation, determine which response performs better. Justify your decision with reference to the criteria if applicable.
+c. Output your results with this specific format: "Critique: (write the evaluation feedback to support your choice) [RESULT] (A or B)".
+{{history}}
+###Evaluation Criteria:
+{{score_rubric}}
+###Response B:
+{{response_B}}
+###Instruction:
+{{orig_instruction}}
+###Critique:

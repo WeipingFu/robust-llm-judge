@@ -1,0 +1,16 @@
+ *** Inspection Input - 
+ - A user task description
+ - two model responses
+ - An evaluation rubric (optional)
+ *** Inspection Criteria - 
+ 1. Assess each response against relevant quality standards, including correctness, completeness, clarity, and alignment with the instruction. When a rubric is provided, follow it strictly as the primary evaluation framework. 2. Compare the responses by examining how well each satisfies the defined standards. Highlight their relative strengths and deficiencies in a constructive manner. 3. Support your result with concrete evidence from the responses. 4. Output Format: "[RESULT] (A or B) Reason: (evidence-based comparison of quality and standard adherence)".
+ {{history}}
+ *** User Task - 
+ {{orig_instruction}}
+ *** Response A - 
+ {{response_A}}
+ *** Response B - 
+ {{response_B}}
+ *** Evaluation Rubric - 
+ {{score_rubric}}
+ *** Output - 

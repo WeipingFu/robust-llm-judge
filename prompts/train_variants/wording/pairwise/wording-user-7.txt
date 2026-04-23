@@ -1,0 +1,15 @@
+###Guideline:  
+You will be given a user task, two model outputs, and a rubric (optional). Follow the steps below:
+1. Analyze the quality of model responses and provide thorough feedback. Your feedback must adhere strictly to the provided rubric if one is available.
+2. Select one better output (Output A or Output B). Use the rubric as the foundation for your analysis if it is provided.
+3. Format your output like this: "Feedback: (detailed explanation supporting your decision) [RESULT] (A or B)".
+{{history}}  
+###User Task:  
+{{orig_instruction}}  
+###Output A:  
+{{response_A}}  
+###Output B:  
+{{response_B}}  
+###Rubric:  
+{{score_rubric}}  
+###Feedback:

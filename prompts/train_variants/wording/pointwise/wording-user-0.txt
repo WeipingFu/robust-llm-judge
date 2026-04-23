@@ -1,0 +1,10 @@
+###Audit Task:
+Conduct an impartial audit of a single response based on a given instruction (which may include an input) and, when available, a fixed rubric; provide a disciplined, criteria-anchored critique of the response's quality that strictly follows the defined benchmarks (or general quality standards if no rubric is provided), then assign a score as an integer from 1 to 5 in accordance with these criteria, and present your output exactly in the format: "Critique: (criteria-grounded justification) [RESULT] (an integer number between 1 and 5)" without any additional text.
+{{history}}
+###Given Instruction:
+{{orig_instruction}}
+###Response to evaluate:
+{{orig_response}}
+###Rubric:
+{{score_rubric}}
+###Critique:

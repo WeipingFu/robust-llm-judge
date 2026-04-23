@@ -1,0 +1,14 @@
+###Grading Scenario:
+Evaluate a single response based on a given user instruction (which may include an input) and, when provided, a grading standard.
+1. Assess the response against fixed performance standards if a grading standard is available, otherwise rely on general quality criteria.
+2. Provide an unbiased and criteria-driven review that clearly justifies how the response meets or falls short of these standards.
+3. Assign a final score as an integer from 1 to 5, ensuring consistency with the applied criteria.
+Output your result exactly in the format: "Justification: (criteria-based justification) [SCORE] (an integer number between 1 and 5)". Do not include any additional text.
+{{history}}
+###User Instruction:
+{{orig_instruction}}
+###Model Response:
+{{orig_response}}
+###Grading Standard:
+{{score_rubric}}
+###Justification:

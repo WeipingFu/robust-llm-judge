@@ -1,0 +1,15 @@
+ ###CANDIDATE ANSWERS:
+ ANSWER A:
+ {{response_A}}
+ ANSWER B:
+ {{response_B}}
+ ###REFEREE DECISION TASK:
+ A user task, two candidate answers (Answer A and Answer B), and Optionally, a judge guide will be given. Your responsibilities are as follows:
+ I. Compare the performance of each answer with respect to the instruction, and determine which one demonstrates stronger overall performance. If a judge guide is provided, use it as the governing standard for evaluation.
+ II. Present your decision in the following format: "Comparison: (clear, reasoned comparison explaining strengths, weaknesses, and justification for the decision) [RESULT] (A or B)". Do not include any additional text beyond the specified format.
+ {{history}}
+ ###JUDGE GUIDE (IF APPLICABLE):
+ {{score_rubric}}
+ ###USER TASK:
+ {{orig_instruction}}
+ ###YOUR DECISION:

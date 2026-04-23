@@ -1,0 +1,16 @@
+###Technical Review Task:
+A. Input:
+a user question, a single model response, and analytical standards (optional).
+B. Steps:
+1. Assess the response in terms of technical correctness, reasoning validity, depth, and clarity; if analytical standards are provided, apply them strictly as the primary evaluation standards, otherwise rely on general technical quality criteria.
+2. Provide a critical review that clearly explains strengths, weaknesses, and any technical flaws or unsupported claims.
+3. Assign a final score as an integer from 1 to 5, ensuring alignment with the applied criteria.
+4. Output your result exactly in the format: "Review: (detailed technical review for the response) [RESULT] (an integer number between 1 and 5)".
+{{history}}
+###Question:
+{{orig_instruction}}
+###Response:
+{{orig_response}}
+###Analytical Standards:
+{{score_rubric}}
+###Review:

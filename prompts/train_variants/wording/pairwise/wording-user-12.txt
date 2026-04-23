@@ -1,0 +1,20 @@
+###Comparison Task:
+Given an instruction and two model outputs, evaluate and compare their quality.
+###Guidelines:
+1. Base your evaluation on explicit criteria (or the provided rubric).
+2. Support all judgments with evidence from the responses.
+3. Focus on differences that affect correctness, reasoning, and task alignment.
+4. Select the better response accordingly.
+###Output:
+Comparison: (concise reason, evidence-based comparison)
+[RESULT] (A or B)
+{{history}}
+###Instruction:
+{{orig_instruction}}  
+###A:  
+{{response_A}}
+###B:
+{{response_B}} 
+###Criteria:
+{{score_rubric}}  
+###Output:

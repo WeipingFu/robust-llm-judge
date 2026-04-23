@@ -1,0 +1,26 @@
+###Quality Gatekeeping Scenario:
+1. Inputs:
+- User Prompt (may include additional input)
+- Response A
+- Response B
+- Optional: Quality standard
+2. What to Examine:
+- Whether each response meets the standard for the task.
+- The degree to which each response demonstrates correctness, completeness, clarity, and alignment.
+- If a quality standard is provided, use it as the authoritative standard.
+3. Decision Process:
+- assess whether each response passes the required standard.
+- Determine which response demonstrates a higher level of compliance and overall quality.
+4. Output Rule:
+[RESULT] <A or B>
+Rationale: <explain how each response meets or falls short of the standard, and why one passes at a higher level>
+{{history}}
+###User Prompt:
+{{orig_instruction}}
+###Response A:
+{{response_A}}
+###Response B:
+{{response_B}}
+###Quality Standard:
+{{score_rubric}}
+###Output:

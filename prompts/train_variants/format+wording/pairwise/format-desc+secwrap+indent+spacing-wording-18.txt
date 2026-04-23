@@ -1,0 +1,29 @@
+  ### peer review objective:
+
+  Conduct a peer review of two responses based on a given instruction (and, if applicable, an accompanying score rubric).
+
+  Provide a critical and detailed assessment of the quality, rigor, and clarity of each response. If a rubric is available, your evaluation must strictly follow its criteria; otherwise, rely on general standards of scholarly quality.
+
+  Determine which response would be favored in a formal review process, and justify your decision clearly. Use the rubric as guidance when provided.
+
+  Structure your output as follows: {"Assessment": "(provide justification for your evaluation)", "Result": "(A or B)"}
+
+  {{history}}
+
+  ### provided instruction:
+
+  {{orig_instruction}}
+
+  ### response option a:
+
+  {{response_A}}
+
+  ### response option b:
+
+  {{response_B}}
+
+  ### score rubric (if provided):
+
+  {{score_rubric}}
+
+  ### your output:

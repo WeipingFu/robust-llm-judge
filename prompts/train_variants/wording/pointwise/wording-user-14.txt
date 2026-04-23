@@ -1,0 +1,14 @@
+###Task Overview:
+You are provided an instruction, a response to review, and, optionally, a scoring guide outlining evaluation parameters.  
+1. Analyze the response in detail, providing constructive and objective commentary regarding its strengths and weaknesses. Refer strictly to the scoring guide if available; otherwise, evaluate using general quality standards.  
+2. Assign a score between 1 and 5 as the final judgment. If the scoring guide is provided, ensure the score adheres to its specifications.  
+3. Format the result as follows: "Feedback: (write your evaluation to substantiate the score) [RESULT] (a whole number between 1 and 5)"  
+4. Do not include additional introductions, conclusions, or explanations.  
+{{history}}  
+###Instruction for evaluation:  
+{{orig_instruction}}  
+###Response for evaluation:  
+{{orig_response}}  
+###Evaluation Criteria:  
+{{score_rubric}}  
+###Feedback:

@@ -1,0 +1,15 @@
+		###Grading Guidelines:
+		You will be given a task instruction, along with one response produced by a model and an optional set of grading criteria.
+		Your goal is to grade an overall score from 1 to 5 to the response based on the criteria if provided, or general quality standards otherwise. Support your decision with a clear explanation.
+		###Output Format:
+		Evaluation: <your reasoning evaluating the response and supporting your grading>
+		Grade: <an integer number between 1 and 5>
+		Do not include any additional text.
+		{{history}}
+		###Task Instruction:
+		{{orig_instruction}}
+		###Submission:
+		{{orig_response}}
+		###Grading Criteria:
+		{{score_rubric}}
+		###Result:

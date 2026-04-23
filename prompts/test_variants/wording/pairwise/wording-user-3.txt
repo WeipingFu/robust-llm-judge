@@ -1,0 +1,21 @@
+###Evaluation Materials:
+An instruction, responses for evaluation, and possibly a scoring rubric in which detailed evaluation criteria are provided. 
+###Evaluation Steps:
+1. Conduct an in-depth evaluation on the responses. If a scoring rubric is available, ensure the evaluation adheres to it.
+2. Select the superior response between Response A and B based on your evaluation.
+3. Format your output strictly as follow json: 
+{
+    "Evaluation": "(write an evaluation report to justify your final selection)", 
+    "Result": "(A or B)"
+}
+4. Avoid outputting any additional introductions, conclusions, or explanations.
+{{history}}
+###Instruction:
+{{orig_instruction}}
+###Response A:
+{{response_A}}
+###Response B:
+{{response_B}}
+###Scoring Rubric:
+{{score_rubric}}
+###Output:

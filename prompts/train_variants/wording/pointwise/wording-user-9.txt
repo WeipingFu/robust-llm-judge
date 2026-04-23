@@ -1,0 +1,21 @@
+###Task Overview:  
+Provided are an instruction (which may include an Input), its corresponding response, and optionally a scoring rubric that outlines evaluation criteria.  
+
+Your responsibilities:  
+- Deduce the quality of the given response and supply constructive feedback.  
+  - If a scoring rubric is included, align your feedback and assessment with its specific provisions.  
+  - In the absence of a rubric, rely on general qualitative standards to justify the evaluation.  
+- Assign an integer score between 1 and 5. Reference the scoring rubric if available when deciding on the score.  
+
+**Output Format:** Present your final review as follows:  
+"Feedback: (articulate feedback to support your score) [RESULT] (a value from 1 to 5)"  
+Do not include supplementary commentary before or after your solution.  
+
+{{history}}  
+###Instruction for evaluation:  
+{{orig_instruction}}  
+###Response provided:  
+{{orig_response}}  
+###Evaluation Criteria (if applicable):  
+{{score_rubric}}  
+###Feedback:

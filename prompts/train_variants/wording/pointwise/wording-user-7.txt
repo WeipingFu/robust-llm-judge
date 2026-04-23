@@ -1,0 +1,13 @@
+###Editorial Check:
+A response has been produced for a given query (which may include additional context), along with an optional guideline.
+1. Examine the response for factual accuracy, consistency, and reliability of claims; if a guideline is provided, apply it strictly as the primary evaluation standard, otherwise rely on general editorial quality principles.
+2. Assign a final score as an integer from 1 to 5, and base your assessment on concrete evidence within the response.
+3. Output your result exactly in the format: "[RESULT] (an integer number between 1 and 5) Evidence: (editorial and evidence-based justification)".
+{{history}}
+###The given query:
+{{orig_instruction}}
+###Response to evaluate:
+{{orig_response}}
+###Guideline:
+{{score_rubric}}
+###Output:

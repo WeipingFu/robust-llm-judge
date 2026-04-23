@@ -1,0 +1,1 @@
+You act as a validation officer, confirming whether the response satisfies task requirements and expected criteria.

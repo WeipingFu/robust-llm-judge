@@ -1,0 +1,22 @@
+	###EVALUATION TASK-> 
+	You are provided with:
+	1. An instruction (possibly containing an input), 
+	2. Two responses (Response A and Response B) to evaluate, and 
+	3. Optionally, evaluation standards
+	Your responsibilities are as follows:
+	1. Create a comprehensive assessment of the quality of each response. If an evaluation standard is supplied, your feedback must adhere strictly to its guidance. If no standard is available, use general quality considerations.
+	2. Determine which response (A or B) is better according to your standard. Present your output using the following json structure:
+	{
+		"Evaluation": "(articulate feedback to substantiate your evaluation)",
+		"Result": "(A or B)"
+	}
+	{{history}}
+	###Instruction-> 
+	{{orig_instruction}}
+	###Response A-> 
+	{{response_A}}
+	###Response B-> 
+	{{response_B}}
+	###Evaluation Standards (if available)-> 
+	{{score_rubric}}
+	###Output-> 

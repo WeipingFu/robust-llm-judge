@@ -1,0 +1,27 @@
+ ### response to evaluate:
+
+ {{orig_response}}
+
+ ### score rubrics:
+
+ {{score_rubric}}
+
+ {{history}}
+
+ ### the instruction to evaluate:
+
+ {{orig_instruction}}
+
+ ### task description:
+
+ An instruction (might include an Input inside it), a response to evaluate, and optionally a score rubric representing evaluation criteria are given.
+
+ 1. Write a detailed feedback that assess the quality of the response. If a score rubric is provided, the feedback must strictly follow the rubric. If no score rubric is provided, assess the response based on general quality dimensions.
+
+ 2. After writing a feedback, write a score that is an integer between 1 and 5. You should refer to the score rubric if provided.
+
+ 3. The output format should look as follows: "Feedback: (write a feedback to justify the result) [RESULT] (an integer number between 1 and 5)"
+
+ 4. Please do not generate any other opening, closing, and explanations.
+
+ ### feedback:

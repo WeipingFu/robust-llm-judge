@@ -1,0 +1,15 @@
+    ###User Instruction-> 
+    {{orig_instruction}}
+    ###Response A-> 
+    {{response_A}}
+    ###Response B-> 
+    {{response_B}}
+    {{history}}
+    ###Assignment Overview-> 
+    a. You will be provided:
+    A user instruction (potentially containing an Input), a response to evaluate, and possibly a score rubric defining the specific evaluation criteria.
+    b. The steps you should follow:
+    1. Craft a thorough review that reflects the quality of the responses. If score rubrics are included, you should follow the rubrics. If not, review the responses using general quality dimensions.	2. Select a better one between Response A and B after review. Reference the score rubrics if available.	3. Return your output in the format: "Review: (give your review on responses that support your final choice) [RESULT] (A or B)".	4. Refrain from generating any additional opening, closing, or explanations.
+    ###Score Rubrics-> 
+    {{score_rubric}}
+    ###Review-> 

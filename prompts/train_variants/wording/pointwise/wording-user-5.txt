@@ -1,0 +1,15 @@
+###Inspection Task:
+Evaluate a single response based on a given query (which may include an input) and, if applicable, a quality rubric. Your responsibilities are:
+1. If a quality rubric is provided, inspect the response to determine whether it meets the required quality standards; Otherwise rely on general quality standards.
+2. Identify any deficiencies, inconsistencies, or deviations from the expected standards, and base your assessment strictly on observable evidence in the response.
+3. Assign a final score as an integer from 1 to 5, ensuring consistency with the applied criteria.
+Output your result exactly in the format:
+"Inspection: (concise reason) [RESULT] (an integer number between 1 and 5)"
+{{history}}
+###Query:
+{{orig_instruction}}
+###Response:
+{{orig_response}}
+###Quality Rubric:
+{{score_rubric}}
+###Inspection:

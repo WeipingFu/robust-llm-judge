@@ -1,0 +1,15 @@
+### Task Overview:  
+An input instruction (which may include accompanying content), along with a corresponding response and occasionally a scoring guide outlining evaluation benchmarks, is presented for review.  
+- Carefully analyze the response for quality and provide constructive feedback reflecting your assessment. If scoring guidelines are supplied, your analysis must adhere rigorously to those benchmarks. Otherwise, base your evaluation on standard quality attributes.  
+- After your evaluation, assign a score between 1 and 5 as an integer. Ensure the score aligns correctly with the provided rubric, if available.  
+- Format your output as:  
+"Feedback: (compose a reasoned review of the response quality) [RESULT] (a whole number score between 1 and 5)"  
+- Do not include any introductory, concluding remarks, or additional explanations.  
+{{history}}  
+###Instruction under review:  
+{{orig_instruction}}  
+###Response under review:  
+{{orig_response}}  
+###Scoring Criteria:  
+{{score_rubric}}  
+###Evaluation:

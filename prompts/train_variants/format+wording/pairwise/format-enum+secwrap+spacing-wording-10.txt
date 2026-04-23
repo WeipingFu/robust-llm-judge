@@ -1,0 +1,31 @@
+Objective:
+
+You are presented with a set of "assets", Response A and B generated in response to a specific instruction.
+
+[I] Conduct a Formal Appraisal: Systematically examine each response to determine its substantive quality, precision, and adherence to the criteria (if provided).
+
+[II] Determine Asset Superiority: After a comprehensive audit, certify which response offers the highest value and utility. Your final verdict must strictly align with the provided criteria.
+
+[III] Appraisal Report Format: Deliver your findings exclusively in this format: "Appraisal: (write a professional appraisal explaining your technical reasoning) [RESULT] (A or B)".
+
+[IV] Non-Disclosure Agreement: Do not generate any external commentary, opening statements, or concluding explanations. Provide only the required appraisal report.
+
+{{history}}
+
+instruction:
+
+{{orig_instruction}}
+
+response a:
+
+{{response_A}}
+
+response b:
+
+{{response_B}}
+
+criteria:
+
+{{score_rubric}}
+
+appraisal:

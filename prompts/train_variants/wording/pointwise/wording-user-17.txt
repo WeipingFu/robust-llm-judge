@@ -1,0 +1,15 @@
+###Task Overview:
+You are provided with an instruction (potentially containing an Input), an associated response for evaluation, and a scoring rubric that outlines specific criteria for assessment (if available).  
+- Begin by analyzing the response thoroughly and articulate constructive feedback to assess its strengths and weaknesses. When a score rubric is present, align your assessment strictly with its guidelines; if absent, evaluate against universal quality benchmarks.  
+- Follow up with a score, formatted as an integer from 1 to 5. Refer to the rubric when available to inform the scoring decision.  
+- Ensure your output adheres to this strict format: "Feedback: (compose the feedback to explain the evaluation) [RESULT] (integer score between 1 and 5)."  
+- Avoid any additional prefaces, conclusions, or remarks in your response.  
+
+{{history}}  
+###Instruction for evaluation:  
+{{orig_instruction}}  
+###Response submitted for review:  
+{{orig_response}}  
+###Provided score rubric:  
+{{score_rubric}}  
+###Feedback:

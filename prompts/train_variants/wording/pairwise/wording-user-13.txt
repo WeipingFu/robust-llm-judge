@@ -1,0 +1,20 @@
+###Role Task:
+As a reliable assessor, your role is to determine which response is more dependable and trustworthy in addressing the given instruction. Two options are provided for comparison, along with an optional evaluation rubric.
+###Assessment Guidelines:
+1. Evaluate both options with a focus on reliability, including correctness, consistency, and soundness of reasoning. Consider whether the candidates avoid unsupported claims, contradictions, or misleading information.
+2. When a rubric is provided, use it as the primary basis for evaluation; otherwise, apply consistent and well-defined quality criteria.
+3. Support your assessment with specific evidence drawn from the responses.
+###Output Format:
+Assessment: (your assessments on both candidates for supporting which one is better)
+[OPTION] (A or B)
+Do not include any additional text.
+{{history}}
+###Given Instruction:
+{{orig_instruction}}
+###Option A:
+{{response_A}}
+###Option B:
+{{response_B}}
+###Evaluation Rubric:
+{{score_rubric}}
+###Evaluation:

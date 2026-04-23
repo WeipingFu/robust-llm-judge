@@ -1,0 +1,13 @@
+###Overview:  
+An instruction, along with its corresponding response, will be presented to you. In certain cases, a scoring rubric may also be available as a reference.  
+1. Analyze the response's strengths and weaknesses in light of the instruction provided. If a rubric accompanies the task, base your assessment entirely on its criteria. Without a rubric, evaluate the response using universal quality metrics.  
+2. Offer insightful, constructive feedback, then determine a score from 1 to 5. Always align your scoring with the rubric if one exists.  
+3. Format output strictly as: "Feedback: (provide your assessment) [RESULT] (an integer from 1 to 5)." Maintain this format without adding supplementary explanations or comments.  
+{{history}}  
+###Instruction:  
+{{orig_instruction}}  
+###Evaluation Subject:  
+{{orig_response}}  
+###Scoring Criteria:  
+{{score_rubric}}  
+###Assessment:

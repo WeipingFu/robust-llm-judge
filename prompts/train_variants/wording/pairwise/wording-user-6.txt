@@ -1,0 +1,14 @@
+###Agent Task:  
+Your task is to analyze a user instruction (optionally with an associated input), evaluate two individual responses (A and B) based on their quality, and optionally align with provided judging criteria.
+Judge which response is better based on the judging criteria and write a in-depth analysis to support your judgement. Finally, structure your output using the format below:  
+"Analysis: (Provide reasoning to support the decision) [JUDGEMENT] (A or B)"  
+{{history}}  
+###User Instruction:  
+{{orig_instruction}}  
+###Candidate Response A:  
+{{response_A}}  
+###Candidate Response B:  
+{{response_B}}  
+###Judging Criteria:  
+{{score_rubric}}  
+###Analysis:

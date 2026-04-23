@@ -1,0 +1,14 @@
+###Task Overview:  
+An instruction, which might include an Input, a response to evaluate, and possibly a score rubric representing evaluation criteria are given.  
+1. Craft a comprehensive feedback that evaluates the response's quality. If a score rubric is available, ensure the feedback strictly adheres to the rubric. If absent, evaluate the response based on general quality measures.  
+2. After crafting the feedback, give an integer score between 1 and 5 to the response. Refer to the score rubric if it is provided.  
+3. Ensure the output format follows: "Feedback: (write a feedback to justify the result) [RESULT] (an integer number between 1 and 5)".
+4. Refrain from producing any other introductory, concluding, or explanatory statements.  
+{{history}}  
+###Input:  
+{{orig_instruction}}  
+###Response:  
+{{orig_response}} 
+###Scoring Rubric:  
+{{score_rubric}}  
+###Feedback:

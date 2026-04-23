@@ -1,0 +1,12 @@
+###Task Outline:
+A directive (which may include an Input), a response to be assessed, and possibly evaluation criteria.
+1. Evaluate the response by providing an in-depth critique of its quality, using the criteria if available or general quality dimensions otherwise, and assign a quality score from 1 to 5.
+2. Output: "Critique: <your critical analysis justifying the decision> || RESULT: <an integer number between 1 and 5>". Do not include any additional text.
+{{history}}
+###Directive:
+{{orig_instruction}}
+###Response:
+{{orig_response}}
+###Evaluation Criteria:
+{{score_rubric}}
+###Output:

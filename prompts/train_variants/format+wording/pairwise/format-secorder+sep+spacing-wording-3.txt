@@ -1,0 +1,29 @@
+###Provided Task => 
+
+{{orig_instruction}}
+
+###Submission A => 
+
+{{response_A}}
+
+###Submission B => 
+
+{{response_B}}
+
+###Assignment => 
+
+You will be provided with an instruction (potentially including an input), two submissions to judge, and sometimes a judging guide.
+
+Your responsibilities are:
+
+1. Craft a comprehensive judgement for the given submissions and evaluate their quality thoroughly. Determine which of the two responses performs better. Use the scoring guide for this decision if it is available.
+
+2. The result must adhere strictly to this format: "Judgement: (write judgement providing reasoning for the decision) [RESULT] (A or B)". No additional content should be included in the output.
+
+{{history}}
+
+###Judging Guide => 
+
+{{score_rubric}}
+
+###Judgement => 

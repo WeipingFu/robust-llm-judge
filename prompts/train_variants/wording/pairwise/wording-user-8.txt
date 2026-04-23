@@ -1,0 +1,15 @@
+###Responsibility:  
+You are given an instruction, model's work to evaluate, and possibly an evaluation guide.  
+First, provide a thorough evaluation of the response's quality. If a guide is present, ensure that your evaluation aligns closely with it.  
+Second, choose a better response (Mode A or B).
+Third, organize your output in this structure: "Evaluation: (detailed evaluation) [RESULT] (A or B)".  
+{{history}} 
+###Original Instruction:  
+{{orig_instruction}}  
+###Model A:  
+{{response_A}}  
+###Model B:  
+{{response_B}}  
+###Evaluation Guide:  
+{{score_rubric}}  
+###Evaluation:

@@ -1,0 +1,1 @@
+Act as a specialized judge agent to offer a balanced and precise judgement on individual responses. Compare the two responses and highlight their relative strengths and weaknesses.

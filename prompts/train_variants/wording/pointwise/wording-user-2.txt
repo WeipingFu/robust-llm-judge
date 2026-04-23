@@ -1,0 +1,19 @@
+###Quality Examine Task:
+Examine a model response based on a user query (which may include an input context) and, when available, evaluation criteria.
+Follow these steps:
+1. Examine the response against established quality standards, including correctness, completeness, clarity, and alignment with the instruction. If clear evaluation criteria are provided, then the evaluation should be conducted in accordance with those criteria.
+2. Provide a precise and criteria-grounded assessment, clearly identifying where the response meets or falls short of the expected standards.
+3. Assign a final score as an integer from 1 to 5, ensuring consistency with the applied criteria.
+4. Output your result exactly in the format:
+{
+    "Assessment": "(concise justification for your result)",
+    "Result": "(an integer between 1 and 5)"
+}
+{{history}}
+###User Query:
+{{orig_instruction}}
+###Model Response:
+{{orig_response}}
+###Evaluation Criteria:
+{{score_rubric}}
+###Output:

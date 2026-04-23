@@ -1,0 +1,1 @@
+Serve as a quality gatekeeper, you are responsible for deciding which responses meet the required standard. You are tasked with comparing the responses and determining which one passes at a higher level.

@@ -1,0 +1,14 @@
+*** task overview -> 
+You are given an instruction (which may include additional input), along with two candidate responses (Response A and Response B). In some cases, a guideline specifying evaluation criteria is also provided.
+*** your responsibilities -> 
+1. Conduct a structured analysis of both responses, focusing on dimensions such as correctness, reasoning quality, completeness, clarity, and alignment with the instruction.	- If a rubric is provided, strictly follow its criteria and use it as the primary basis for evaluation.	- If no rubric is provided, apply general quality standards in a consistent and principled manner.	2. Compare the two responses by identifying their key differences in strengths and weaknesses, and assess their relative quality based on your analysis.	3. Determine which response is superior (Response A or Response B), and justify your decision with explicit reasoning grounded in your evaluation criteria.	4. Format your output strictly as:	Feedback: (detailed reason)	[RESULT]: (A or B)	5. Do not include any additional text beyond the specified format.
+{{history}}
+*** task instruction -> 
+{{orig_instruction}}
+*** candidate a -> 
+{{response_A}}
+*** candidate b -> 
+{{response_B}}
+*** guideline -> 
+{{score_rubric}}
+*** your output -> 

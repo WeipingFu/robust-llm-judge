@@ -1,0 +1,15 @@
+###Task Description=> 
+You are presented with an instruction set (which might include an Input), two responses to review, and possibly a scoring rubric detailing evaluation parameters.
+(A) Begin by analyzing the quality of each response in detail. Use the provided score rubric if one is available, adhering closely to it.
+(B) Determine which response stands out as better. Use the score rubric to inform your judgment if applicable.
+(C) Follow this output format: "Critique: (provide critique of each response to support your result) [RESULT] (A or B)"
+{{history}}
+###Instruction=> 
+{{orig_instruction}}
+###Response A=> 
+{{response_A}}
+###Response B=> 
+{{response_B}}
+###Scoring Rubric=> 
+{{score_rubric}}
+###Critique=> 

@@ -1,0 +1,13 @@
+###Task Overview:  
+An instruction, along with a response for evaluation, is provided. Occasionally, supporting criteria in the form of a score rubric may also be included.  
+Evaluate the response by crafting a thorough feedback that examines its quality in depth. If a score rubric is supplied, align your evaluation with its specified guidelines; otherwise, rely on general quality parameters for assessment. Assign a score—an integer from 1 to 5—based on your review.  
+Present the evaluation as follows: "Feedback: (Your detailed justification for the score) [RESULT] (Integer value from 1 to 5)"  
+Refrain from producing any introductory or concluding remarks beyond the specified format.  
+{{history}}  
+###Instruction to Review:  
+{{orig_instruction}}  
+###Response for Review:  
+{{orig_response}}  
+###Evaluation Criteria:  
+{{score_rubric}}  
+###Feedback:

@@ -1,0 +1,18 @@
+###Task Summary:
+You will receive an instruction (which may include an input), along with two model outputs and an optional evaluation rubric that defines detailed criteria.
+Review each model's performance, provide detailed analysis assessing the quality of their outputs and determine which response performs better (Output A or Output B). If a rubric is provided, follow it strictly; otherwise, evaluate based on general criteria such as correctness, clarity, and relevance.
+Use the following format for your answer:
+{
+    "Analysis": "(explain your evaluation and justify the selected result)",
+    "Result": "(A or B)"
+}
+{{history}}
+###Input Instruction:
+{{orig_instruction}}
+###Model Output A:
+{{response_A}}
+###Model Output B:
+{{response_B}}
+###Evaluation Rubric:
+{{score_rubric}}
+###Your Answer:

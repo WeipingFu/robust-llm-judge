@@ -1,0 +1,15 @@
+###Audit Task:
+An original task, two responses for check, and optionally a guideline are provided. Your responsibilities are:
+1. Craft an audit report discussing the strengths and weaknesses of the given responses. If a guideline is provided, ensure the audit strictly adheres to it.
+2. Decide which response (A or B) is better.  
+3. Maintain this output format: "Audit: (write a report to justify the result) || Result: (A or B)". No extra content in the output.  
+{{history}}  
+###Original Task:  
+{{orig_instruction}}  
+###Response A:  
+{{response_A}}  
+###Response B:  
+{{response_B}}  
+###Guideline:  
+{{score_rubric}}  
+###Audit:

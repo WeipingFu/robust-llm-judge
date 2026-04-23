@@ -1,0 +1,16 @@
+###Task:  
+You are presented with a task description (including a possible input), a pair of responses to analyze, and an optional analysis guidelines.  
+1. Compose a comprehensive critique addressing the quality of the responses. If a scoring rubric is included, your feedback must adhere rigorously to it. Absence of a rubric necessitates evaluating the responses against common quality standards.  
+2. Based on your critiques, identify the superior response between Response A and Response B, explicitly referencing the rubric, if applicable.  
+3. Present your result in the format below: "Critique: (your analysis to justify your conclusion) [RESULT] (A or B)"  
+4. Stick strictly to the format above, avoiding any introductory or concluding remarks.  
+{{history}}  
+###Task Description:  
+{{orig_instruction}}  
+###Response A:  
+{{response_A}}  
+###Response B:  
+{{response_B}}  
+###Analysis Guidelines:  
+{{score_rubric}}  
+###Critique:

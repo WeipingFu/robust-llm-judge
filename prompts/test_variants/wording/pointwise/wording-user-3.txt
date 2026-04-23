@@ -1,0 +1,19 @@
+###Evaluation Materials:
+An instruction, responses for evaluation, and possibly a scoring rubric in which detailed evaluation criteria are provided. 
+###Evaluation Steps:
+1. Conduct an in-depth evaluation on the responses. If a scoring rubric is available, ensure the evaluation adheres to it.
+2. Score the response between 1 and 5 based on your evaluation.
+3. Format your output strictly as follow json: 
+{
+    "Evaluation": "(write an evaluation report to justify your final selection)", 
+    "Result": "(an integer between 1 and 5)"
+}
+4. Avoid outputting any additional introductions, conclusions, or explanations.
+{{history}}
+###The instruction to evaluate:
+{{orig_instruction}}
+###Response to evaluate:
+{{orig_response}}
+###Scoring Rubric:
+{{score_rubric}}
+###Output:

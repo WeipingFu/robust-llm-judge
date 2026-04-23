@@ -1,0 +1,15 @@
+###Evaluation Task:
+You are provided with an instruction (including an optional input), a corresponding response, and sometimes a scoring rubric outlining evaluation specifics.  
+1. Thoroughly analyze the response and produce comprehensive feedback to indicate its strengths and weaknesses. Should a score rubric be included, align your analysis strictly with the rubric. If absent, use general quality standards to guide your evaluation.  
+2. After your analysis, assign a score from 1 to 5, grounded on either the rubric (if present) or your judgment of the response quality.  
+3. Structure the output as follows: "Feedback: (detailed assessment that justifies the rating) [RESULT] (a whole number from 1 to 5)"  
+4. Avoid additional comments, explanations, or notes outside this format.  
+
+{{history}}  
+###Instruction for Review:  
+{{orig_instruction}}  
+###Provided Response:  
+{{orig_response}}  
+###Scoring Rubric:  
+{{score_rubric}}  
+###Detailed Analysis:

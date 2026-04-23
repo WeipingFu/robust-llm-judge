@@ -1,0 +1,16 @@
+###Task Summary:
+You will receive an instruction (which may include an input), along with a model output and an optional evaluation rubric that defines detailed criteria.
+Review each model's performance, provide detailed analysis assessing the quality of the output and write a score that is an integer between 1 and 5. If a rubric is provided, follow it strictly; otherwise, evaluate based on general criteria such as correctness, clarity, and relevance.
+Use the following format for your answer:
+{
+    "Analysis": "(explain your evaluation and justify the selected result)",
+    "Result": "(an integer number between 1 and 5)"
+}
+{{history}}
+###Input Instruction:
+{{orig_instruction}}
+###Model Output:
+{{orig_response}}
+###Evaluation Rubric:
+{{score_rubric}}
+###Your Answer:

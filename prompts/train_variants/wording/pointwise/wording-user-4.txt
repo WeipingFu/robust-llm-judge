@@ -1,0 +1,13 @@
+###Overview:
+You will be provided with a task (which may embed an Input), a response to examine, and, optionally, quality criteria.
+1. Examine the response for adherence to task requirements and quality standards. if the quality criteria are given, apply them strictly as the primary basis for evaluation.
+2. Assign a final score as an integer from 1 to 5, ensuring consistency with the applied criteria.
+3. Provide a reason to support your final score and output your result exactly in the format: "[SCORE] (an integer number between 1 and 5) || Reason: (concise justification)".
+{{history}}
+###Task:
+{{orig_instruction}}
+###Response:
+{{orig_response}}
+###Quality Criteria:
+{{score_rubric}}
+###Your Output:

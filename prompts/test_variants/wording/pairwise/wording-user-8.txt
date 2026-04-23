@@ -1,0 +1,18 @@
+###Examination Task:
+A task description, a response for evaluation, and sometimes a scoring rubric with evaluation criteria are given.
+1. Examine both responses carefully, following the evaluation criteria if provided or general quality factors otherwise, and determine which one performs better overall.
+2. Explain your reasoning by highlighting the relative strengths and weaknesses of the responses.
+3. Present your answer in the following format:
+Decision: <A or B>
+Examination: <your detailed reason>
+4. Do not include any additional text beyond the specified format.
+{{history}}
+###Task Description:
+{{orig_instruction}}
+###Response A:
+{{response_A}}
+###Response B:
+{{response_B}}
+###Evaluation Criteria:
+{{score_rubric}}
+###Final Output:

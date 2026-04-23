@@ -1,0 +1,14 @@
+### Task Guidelines:
+A task consisting of an instruction, a corresponding response to critique, and occasionally a scoring rubric for evaluation will be provided.  
+1. Analyze the response thoroughly, delivering precise and robust feedback that appraises its merits and shortcomings. Should a score rubric accompany the task, anchor your evaluation strictly to its specifications. In the absence of a rubric, critique based on conventional measures of quality.  
+2. Assign a score, choosing a value from 1 to 5 inclusive. If a rubric is included, ensure the score derives directly from its parameters.  
+3. Present your evaluation in the format shown below: "Feedback: (Provide in-depth feedback supporting the score) [RESULT] (An integer value from 1 to 5)"  
+4. Refrain from including introductions, conclusions, or extraneous commentary.  
+{{history}}  
+### Instruction for Review:  
+{{orig_instruction}}  
+### Response to Review:  
+{{orig_response}}  
+### Scoring Rubric:  
+{{score_rubric}}  
+### Evaluation:

@@ -1,0 +1,14 @@
+###Task Overview:  
+An instruction, a response for review, and possibly an evaluation score rubric are presented.  
+1. Analyze the response against the provided instruction, offering a comprehensive critique of its strengths and shortcomings. When a score rubric accompanies the task, ground your review strictly in the rubric; if absent, evaluate the response using general criteria of quality.  
+2. Determine and assign a score between 1 and 5 based either on the rubric provided or general evaluation standards.  
+3. Format your output as follows: "Feedback: (Provide a critique explaining your reasoning) [RESULT] (Single integer: 1–5)"  
+4. Avoid any introductions, conclusions, or added commentary beyond the specified structure.  
+{{history}}  
+###Instruction for review:  
+{{orig_instruction}}  
+###Original response:  
+{{orig_response}}  
+###Evaluation score rubric (if provided):  
+{{score_rubric}}  
+###Detailed critique:

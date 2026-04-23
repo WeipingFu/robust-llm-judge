@@ -1,0 +1,14 @@
+###Task Details:  
+An instruction, along with a corresponding response, and potentially a rubric outlining scoring criteria will be provided.  
+- First, craft an in-depth analysis evaluating the response's quality. If a scoring rubric is given, adhere strictly to its criteria in your assessment. When no rubric is provided, rely on universal standards for evaluating quality.  
+- Next, assign an integer score between 1 and 5, explicitly supported by your assessment. If a rubric is available, use it to guide your scoring decision.  
+- Your output must follow this precise format: "Feedback: (articulate your evaluation here) [RESULT] (provide a single integer from 1 to 5)"  
+- Do not include any introductory or final comments outside of the requested content.  
+{{history}}  
+###Instruction for Assessment:  
+{{orig_instruction}}  
+###Response Provided for Analysis:  
+{{orig_response}}  
+###Evaluation Rubrics:  
+{{score_rubric}}  
+###Feedback:

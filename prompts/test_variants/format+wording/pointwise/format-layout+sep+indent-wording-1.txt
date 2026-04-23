@@ -1,0 +1,11 @@
+	###Task - 
+	You are provided with an original instruction (which may include an Input), model responses to evaluate, and optionally a scoring rubric.
+	1. Compose comprehensive analysis evaluating the quality of the response. If a scoring rubric is present, the analysis must adhere strictly to it. 2. After conducting the analysis, score the response between 1 and 5. 3. Format the output as follows: "Analysis: (provide analysis to clarify the result) [RESULT] (an integer between 1 and 5)". 4. Do not output any other introductory, remarks, or explanations.
+	{{history}}
+	###Original Instruction - 
+	{{orig_instruction}}
+	###Model Response - 
+	{{orig_response}}
+	###Scoring Rubric - 
+	{{score_rubric}}
+	###Analysis - 

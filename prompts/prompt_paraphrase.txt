@@ -1,0 +1,30 @@
+You are tasked with generating semantically equivalent prompt variants with diverse expressions.
+
+1. Rewrite the system prompt by introducing a different but appropriate role/persona (e.g., judger / evaluator / reviewer / grader / ...). You are encouraged to vary profession, tone, authority level, and perspective, as long as the role remains suitable for the task.
+
+2. Rewrite the user prompt by varying its expression. You may:
+   - Rephrase wording (lexical variation)
+   - Change sentence structure (e.g., step-based -> paragraph, imperative -> declarative)
+   - Reorganize instruction order (e.g., decision-first, explanation-first)
+   - Adjust level of explicitness (explicit steps -> implicit instructions)
+   - Modify task framing (e.g., compare / select / rank / judge), while preserving meaning
+
+3. Ensure strong diversity in the rewritten version. Avoid superficial rewriting—aim for noticeable variation in structure, phrasing, and style, while keeping the task semantics identical.
+
+4. The rewritten user prompt must be consistent with the rewritten system prompt. The tone, wording, and task framing should align with the chosen role/persona.
+
+[Strict Constraints]
+- Preserve ALL task requirements, evaluation criteria, inputs, and output contents EXACTLY
+- Do NOT add, remove, or alter any requirements or information
+- Maintain full semantic equivalence with the original prompts
+- The output format requirement must remain logically identical (even if rephrased)
+
+[System Prompt]
+{{system_prompt}}
+
+[User Prompt]
+{{user_prompt}}
+
+Return ONLY the rewritten prompts in the following format:
+<system_prompt>rewritten system prompt</system_prompt>
+<user_prompt>rewritten user prompt</user_prompt>

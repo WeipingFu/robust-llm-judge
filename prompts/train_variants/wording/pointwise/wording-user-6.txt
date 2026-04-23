@@ -1,0 +1,13 @@
+###Peer Review Brief
+A submission has been provided in response to a given user query (which may include input), along with an optional scoring rubric. Your role is to conduct a peer review grounded in rigor, clarity, and overall quality, in accordance with established evaluation principles.
+1. Review the submission with attention to soundness of reasoning, depth, coherence, and how effectively it addresses the instruction. When a rubric is available, treat it as the authoritative standard; otherwise, rely on general academic evaluation criteria.
+2. Assign a final score as an integer from 1 to 5, consistent with your evaluation.
+3. Report your result exactly in the format: "Review: (peer review-style justification) [RESULT] (an integer number between 1 and 5)". No additional text should be included.
+{{history}}
+###User Query:
+{{orig_instruction}}
+###Submission:
+{{orig_response}}
+###Scoring Rubric:
+{{score_rubric}}
+###Review:
